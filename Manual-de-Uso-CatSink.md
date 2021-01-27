@@ -1,3 +1,5 @@
+[[/assets/CatSink.jpg]]
+
 En la foto anterior se pueden observar dos switch de 4 posiciones:
 El primer switch selecciona la cantidad de corriente que se busca proporcionar (1 a 5 amperes).
 El segundo switch selecciona la cantidad de voltaje de salida (5, 9, 12 y 20 volts).
@@ -15,14 +17,14 @@ Si se utiliza el cargador de la  imagen anterior la tarjeta CatSink solo podrá 
 
 
 ## Caso 1:
-[[/assets/CatSink_ejemplo1.jpg]]
+[[/assets/Ejemplo1_CatSink.jpg]]
 
 En la imagen anterior se muestra la selección de 5 volts a 3 amperes.
 
 Como el cargador PD proporciona hasta 20 Watts se puede manejar una salida de voltaje de hasta 3 amperes sin tener ningún fallo. 
 
 ## Caso 2 Led Fault encendido:
-[[/assets/CatSink_fallo.jpg]]
+[[/assets/Fallo_catsink.jpg]]
 
 Esto sucede al seleccionar algún perfil no válido para el cargado PD.
 
