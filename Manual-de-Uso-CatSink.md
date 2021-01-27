@@ -1,3 +1,5 @@
+[[/assets/CatSink.jpg]]
+
 En la foto anterior se pueden observar dos switch de 4 posiciones:
 El primer switch selecciona la cantidad de corriente que se busca proporcionar (1 a 5 amperes).
 El segundo switch selecciona la cantidad de voltaje de salida (5, 9, 12 y 20 volts).
