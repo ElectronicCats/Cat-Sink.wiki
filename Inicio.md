@@ -1,6 +1,6 @@
 Bienvenido a Cat-Sink wiki!
 
-[[assets/Catsink_home.jpg]]
+[[/assets/Catsink_home.jpg]] 
 
 CatSink es una herramienta libre y de bajo costo pensada para el uso en el laboratorio de electrónica o proyectos de un tamaño pequeño, que requieran una alimentación de carga de máximo 5 amperes, esta tarjeta funciona como una fuente de voltaje y corriente regulable.
 
