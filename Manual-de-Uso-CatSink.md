@@ -11,11 +11,7 @@ En los siguientes 2 ejemplos se muestran dos tipos de cargadores: uno de 30 Watt
 # Ejemplo 1
 
 Si se utiliza el cargador de la  imagen anterior la tarjeta CatSink solo podrá proporcionar las siguientes salidas:
-
-
-
-
-
+[[/assets/Tabla1.png]]
 ## Caso 1:
 [[/assets/Ejemplo1_CatSink.jpg]]
 
@@ -39,8 +35,7 @@ Cuando se genera alguna de estas inconsistencias la tarjeta entra en modo de fal
 
 # Ejemplo 2
 Como se muestra en la tabla anterior con un cargador de 30 watts es posible utilizar todos los perfiles de DapCat, brindando un máximo de 5 amperes de salida para 5 volts. 
-
-
+[[/assets/Tabla2.png]]
 ## Caso 1:
 [[/assets/Salida_maxima.jpg]]
 
