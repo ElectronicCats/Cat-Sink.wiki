@@ -1,52 +1,51 @@
 [[/assets/CatSink.jpg]]
 
-En la foto anterior se pueden observar dos switch de 4 posiciones:
-El primer switch selecciona la cantidad de corriente que se busca proporcionar (1 a 5 amperes).
-El segundo switch selecciona la cantidad de voltaje de salida (5, 9, 12 y 20 volts).
+In the previous picture, you can observe two 4-position switches:
+The first switch selects the amount of current you want to provide (1 to 5 amperes).
+The second switch selects the output voltage (5, 9, 12, and 20 volts).
 
-Estos valores dependen del cargador que se utilice al conectarlo al puerto USB. 
+These values depend on the charger you use when connecting it to the USB port.
 
-En los siguientes 2 ejemplos se muestran dos tipos de cargadores: uno de 30 Watts y otro de 100 Watts. 
+In the following two examples, we show two types of chargers: one with 30 Watts and another with 100 Watts.
 
-# Ejemplo 1
+# Example 1
 
-Si se utiliza el cargador de la  imagen anterior la tarjeta CatSink solo podrá proporcionar las siguientes salidas:
+If you use the charger from the previous image, the CatSink board can only provide the following outputs:
 [[/assets/Tabla1.png]]
-## Caso 1:
+## Case 1:
 [[/assets/Ejemplo1_CatSink.jpg]]
 
-En la imagen anterior se muestra la selección de 5 volts a 3 amperes.
+In the image above, you can see the selection of 5 volts at 3 amperes.
 
-Como el cargador PD proporciona hasta 20 Watts se puede manejar una salida de voltaje de hasta 3 amperes sin tener ningún fallo. 
+Since the PD charger provides up to 20 Watts, you can handle an output voltage of up to 3 amperes without any issues.
 
-## Caso 2 Led Fault encendido:
+## Case 2 LED Fault on:
 [[/assets/Fallo_catsink.jpg]]
 
-Esto sucede al seleccionar algún perfil no válido para el cargado PD.
+This happens when you select an invalid profile for the PD charger.
 
+The charger can't provide an output of 5 volts at 5 amperes.
 
-El cargador no puede proporcionar una salida de 5 volts a 5 amperes .
+This is due to the amount of current it can supply, which is limited by the charger's power.
 
-Esto sucede por la cantidad de corriente que puede suministrar, que está limitada por la potencia del cargador.
+_Power= Voltage x Current_
 
-_Potencia= Voltaje x Corriente_
+When any of these inconsistencies occur, the board goes into a fault mode, turning on the indicator, signaling that you need to change the output voltage or current.
 
-Cuando se genera alguna de estas inconsistencias la tarjeta entra en modo de fallo, encendiendo el indicador, señalando que debe cambiar el voltaje o corriente de salida. 
-
-# Ejemplo 2
-Como se muestra en la tabla anterior con un cargador de 30 watts es posible utilizar todos los perfiles de DapCat, brindando un máximo de 5 amperes de salida para 5 volts. 
+# Example 2
+As shown in the table above, with a 30-watt charger, you can use all the DapCat profiles, providing a maximum of 5 amperes of output at 5 volts.
 [[/assets/Tabla2.png]]
-## Caso 1:
+## Case 1:
 [[/assets/Salida_maxima.jpg]]
 
-En la imagen anterior se muestra una salida de voltaje de 15 volts, este perfil no existe directamente en CatSink, sin embargo el cargador PD si lo proporciona. Al seleccionar un voltaje de 20 volts a 2 amperes el cargador no puede proporcionar la alimentación necesaria y CatSink ajusta la salida a los 15 volts a 2 amperes que sí puede proporcionar el cargador PD.
+In the image above, you can see an output voltage of 15 volts. This profile doesn't exist directly in CatSink, but the PD charger provides it. By selecting a voltage of 20 volts at 2 amperes, the charger can't provide the necessary power, so CatSink adjusts the output to 15 volts at 2 amperes, which the PD charger can provide.
 
 [[/assets/Ejemplo2_CatSink.jpg]]
-En la imagen anterior se muestra una salida de 20 volts a 1 ampere, salida máxima que puede proporcionar el cargador PD.
+In the image above, you can see an output of 20 volts at 1 ampere, the maximum output the PD charger can provide.
 
-# ## Ejemplo de carga
+# Charging Example
 
-En la siguiente imagen se muestra la alimentación de 3 servomotores a 5 volts y consumiendo un total de 2.2 Amperes, alimentado por un cargador PD de 30 watts utilizando una tarjeta CatSink para regular la alimentación y una tarjeta Bast Pro Mini M0 para el control de las señales PWM.  
+The following image shows the powering of 3 servomotors at 5 volts, consuming a total of 2.2 Amperes, powered by a 30-watt PD charger using a CatSink board to regulate the power and a Bast Pro Mini M0 board for PWM signal control.
 
 [[/assets/Carga_CatSink.jpg]]
 
