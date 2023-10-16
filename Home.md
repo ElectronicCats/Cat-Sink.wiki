@@ -1,4 +1,4 @@
-**Welcome to the CatSink wiki!**
+# **Welcome to the CatSink wiki!**
 
 <p align="center">
 <img src="https://github.com/ElectronicCats/Cat-Sink/assets/44976441/76835078-f56d-47d8-8323-c830a196cece" width="40%">
