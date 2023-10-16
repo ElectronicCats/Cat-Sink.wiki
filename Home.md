@@ -17,6 +17,13 @@ This tool is designed to be portable and can be taken to any workspace along wit
 * Intelligent and flexible system-level power management through optional hub communication with the PC.
 * Enables low-power devices, such as headphones, to negotiate for only the power they require.
 
+## **Find yours in our official store!**
+<a href="https://electroniccats.com/store/magspoof-v4/">
+  <p align="center">
+  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
+  </p>
+</a>
+
 # License
 
 The compilation of materials for this course has been prepared by Electronic Cats under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
