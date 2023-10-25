@@ -4,18 +4,18 @@
 <img src="https://github.com/ElectronicCats/Cat-Sink/assets/44976441/76835078-f56d-47d8-8323-c830a196cece" width="40%">
 </p>
 
-CatSink is a low-cost, open-source tool designed for use in electronics laboratories or small-scale projects requiring a load current of up to 5 amperes. This board functions as an adjustable voltage and current source.
+**CatSink** is an affordable, open-source tool designed for use in electronics laboratories and small-scale projects requiring a load current of up to 5 amperes. This versatile board serves as an adjustable voltage and current source.
 
-CatSink features a USB Type-C input intended to work with the [Power Delivery (PD) protocol](https://github.com/ElectronicCats/Cat-Sink/wiki/0.-What-is-the-Power-Delivery-(PD)-protocol%3F) Release 2.1. This standard includes four different output profiles: 5V, 9V, 12V, and 20V, with the current limited by the power supplied by a charger.
+One of **CatSink's key features** is its USB Type-C input, which is compatible with the [Power Delivery (PD) protocol](https://github.com/ElectronicCats/Cat-Sink/wiki/0.-What-is-the-Power-Delivery-(PD)-protocol%3F) Revision 2.1. This standard offers four different output profiles: 5V, 9V, 12V, and 20V, with the current limited by the power supplied by the charger.
 
-This tool is designed to be portable and can be taken to any workspace along with a PD Type-C charger. Alternatively, it can be incorporated into projects that require any of the aforementioned output profiles while maintaining a compact size.
+**CatSink** is designed with portability in mind, making it an excellent companion for any workspace when combined with a PD Type-C charger. Alternatively, it can seamlessly integrate into projects that require any of the mentioned output profiles while maintaining a compact form factor.
 
-**Advantages of USB Power Delivery Release 2.1**:
-* Increased power levels of existing USB standards up to 100W.
-* Energy direction is no longer fixed, allowing the power supply to come from the host or peripheral device.
-* Optimize power management across multiple peripherals, ensuring each device draws only the power it needs and receives more power when necessary for a specific application.
-* Intelligent and flexible system-level power management through optional hub communication with the PC.
-* Enables low-power devices, such as headphones, to negotiate for only the power they require.
+**Advantages of USB Power Delivery Revision 2.1**:
+* Allows for power levels of up to 100W, exceeding the capabilities of previous USB standards.
+* Unlike older USB standards, this revision permits energy to flow bidirectionally, meaning that power can be supplied by either the host or peripheral device, offering greater flexibility.
+* With this standard, power management across multiple peripherals is highly efficient. Each device draws only the power it needs, ensuring that devices receive the appropriate power for their specific applications.
+* Optional hub communication with the PC allows for system-level power management, optimizing power distribution for enhanced efficiency.
+* Enables low-power devices, such as headphones, to negotiate and receive precisely the power they require, eliminating wastage.
 
 ## **Find yours in our official store!**
 <a href="https://electroniccats.com/store/magspoof-v4/">
