@@ -31,7 +31,7 @@ Currently, there is USB Power Delivery Revision 3.1 which supports up to 240W an
 
 # License
 
-The compilation of materials for this course has been prepared by Electronic Cats under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+The compilation of materials for this course has been prepared by Electronic Cats under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/).
 
 <p align="center">
 <img src="https://github.com/ElectronicCats/MeowMeow/wiki/assets/logo_ec.png">
