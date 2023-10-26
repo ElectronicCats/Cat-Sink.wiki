@@ -4,7 +4,7 @@
 <img src="https://github.com/ElectronicCats/Cat-Sink/assets/44976441/76835078-f56d-47d8-8323-c830a196cece" width="40%">
 </p>
 
-**CatSink** is an affordable, open-source tool designed for use in electronics laboratories and small-scale projects requiring a load current of up to 5 amperes. This versatile board serves as an adjustable voltage and current source.
+**CatSink** is an affordable, open-source tool designed for use in electronics laboratories and small-scale projects supporting a load current of up to 5 amperes. This versatile board serves as an adjustable voltage and current source.
 
 One of **CatSink's key features** is its USB Type-C input, which is compatible with the Power Delivery (PD) protocol Revision 2.1. This standard offers four different output profiles: 5V, 9V, 12V, and 20V, with the current limited by the power supplied by the charger.
 
