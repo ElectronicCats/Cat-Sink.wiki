@@ -20,7 +20,7 @@ One of **CatSink's key features** is its USB Type-C input, which is compatible w
 
 **Cat Sink supports only the Power Delivery Revision 2.1 protocol.**
 
-Currently, there is USB Power Delivery Revision 3.1 which supports up to 240W and higher voltages. If you are interested in knowing more about this new review of USB Power Delivery, you can find it [here](https://www.usb.org/usb-charger-pd).
+Currently, there is USB Power Delivery Revision 3.1 which supports up to 240W and higher voltages. If you are interested in knowing more about this protocol and this new Revision of USB Power Delivery, you can find detailed information [here](https://www.usb.org/usb-charger-pd).
 
 ## **Find yours in our official store!**
 <a href="https://electroniccats.com/store/magspoof-v4/">
