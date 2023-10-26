@@ -17,6 +17,11 @@ One of **CatSink's key features** is its USB Type-C input, which is compatible w
 * Optional hub communication with the PC allows for system-level power management, optimizing power distribution for enhanced efficiency.
 * Enables low-power devices, such as headphones, to negotiate and receive precisely the power they require, eliminating wastage.
 
+
+**Cat Sink supports only the Power Delivery Revision 2.1 protocol.**
+
+Currently, there is USB Power Delivery Revision 3.1 which supports up to 240W and higher voltages. If you are interested in knowing more about this new review of USB Power Delivery, you can find it [here](https://www.usb.org/usb-charger-pd).
+
 ## **Find yours in our official store!**
 <a href="https://electroniccats.com/store/magspoof-v4/">
   <p align="center">
