@@ -1,7 +1,8 @@
 # **Welcome to the CatSink wiki!**
 
 <p align="center">
-<img src="https://github.com/ElectronicCats/Cat-Sink/assets/44976441/76835078-f56d-47d8-8323-c830a196cece" width="40%">
+    <img src="https://github.com/ElectronicCats/Cat-Sink/assets/44976441/76835078-f56d-47d8-8323-c830a196cece" width="60%">
+    <br><strong>CatSink</strong>
 </p>
 
 **CatSink** is an affordable, open-source tool designed for use in electronics laboratories and small-scale projects supporting a load current of up to 5 amperes. This versatile board serves as an adjustable voltage and current source.
