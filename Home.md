@@ -22,16 +22,8 @@ One of **CatSink's key features** is its USB Type-C input, which is compatible w
 Currently, there is USB Power Delivery Revision 3.1 which supports up to 240W and higher voltages. If you are interested in knowing more about this protocol and this new Revision of USB Power Delivery, you can find detailed information [here](https://www.usb.org/usb-charger-pd).
 
 ## **Find yours in our official store!**
-<a href="https://electroniccats.com/store/magspoof-v4/">
+<a href="https://electroniccats.com/store/catsink-usb-c-pd/">
   <p align="center">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91" height="104" />
   </p>
 </a>
-
-# License
-
-The compilation of materials for this course has been prepared by Electronic Cats under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/).
-
-<p align="center">
-<img src="https://github.com/ElectronicCats/MeowMeow/wiki/assets/logo_ec.png">
-</p>
