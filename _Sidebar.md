@@ -27,10 +27,6 @@
     * [Using an invalid PD profile](https://github.com/ElectronicCats/Cat-Sink/wiki/4.-Examples#using-an-invalid-pd-profile)
     * [Using a valid PD profile](https://github.com/ElectronicCats/Cat-Sink/wiki/4.-Examples#using-a-valid-pd-profile-1)
 
-
-
-* [**FAQs**](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs)
-  * [Where can I get a case for my BomberCat? 🪖](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#where-can-i-get-a-case-for-my-bombercat-)
-  * [I need a battery 🔋, What are my options?](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#i-need-a-battery--what-are-my-options)
-  * [My BomberCat has WiFi connectivity issues 📶, What can I do?](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#my-bombercat-has-wifi-connectivity-issues--what-can-i-do)
-  * [My BomberCat is sending extra/random characters](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#my-bombercat-is-sending-extrarandom-characters)
+* [**FAQs**](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs)
+  * [Why do changes in voltage or current profiles for CatSink not affect it without displaying the error indicator?](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs#why-do-changes-in-voltage-or-current-profiles-for-catsink-not-affect-it-without-displaying-the-error-indicator)
+  * [The error indicator is constantly lit](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs#the-error-indicator-is-constantly-lit)
