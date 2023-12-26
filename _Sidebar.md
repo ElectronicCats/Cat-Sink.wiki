@@ -2,9 +2,9 @@
 <img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/8b41059a-b55b-4551-a94d-82d306f6ceff" width=80%>
 </p>
 
-* [**Home**](hhttps://github.com/ElectronicCats/Cat-Sink/wiki)
+* [**Home**](https://github.com/ElectronicCats/Cat-Sink/wiki)
 
-* [**How does PD work?**](hhttps://github.com/ElectronicCats/Cat-Sink/wiki/1.-How-does-PD-work%3F)
+* [**How does PD work?**](https://github.com/ElectronicCats/Cat-Sink/wiki/1.-How-does-PD-work%3F)
   * [How to know if a charger has Power Delivery Protocol?](https://github.com/ElectronicCats/Cat-Sink/wiki/1.-How-does-PD-work%3F#how-to-know-if-a-charger-has-power-delivery-protocol)
 
 * [**CatSink**](https://github.com/ElectronicCats/Cat-Sink/wiki/2.-CatSink)
