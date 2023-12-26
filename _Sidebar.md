@@ -26,6 +26,7 @@
   * [Example 2: Using a 30W Charger](https://github.com/ElectronicCats/Cat-Sink/wiki/4.-Examples#example-2-using-a-30w-charger)
     * [Using an invalid PD profile](https://github.com/ElectronicCats/Cat-Sink/wiki/4.-Examples#using-an-invalid-pd-profile)
     * [Using a valid PD profile](https://github.com/ElectronicCats/Cat-Sink/wiki/4.-Examples#using-a-valid-pd-profile-1)
+  * [Charging example](https://github.com/ElectronicCats/Cat-Sink/wiki/4.-Examples#charging-example)
 
 * [**FAQs**](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs)
   * [Why do changes in voltage or current profiles for CatSink not affect it without displaying the error indicator?](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs#why-do-changes-in-voltage-or-current-profiles-for-catsink-not-affect-it-without-displaying-the-error-indicator)
