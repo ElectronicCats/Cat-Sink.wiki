@@ -31,3 +31,4 @@
 * [**FAQs**](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs)
   * [Why do changes in voltage or current profiles for CatSink not affect it without displaying the error indicator?](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs#why-do-changes-in-voltage-or-current-profiles-for-catsink-not-affect-it-without-displaying-the-error-indicator)
   * [The error indicator is constantly lit](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs#the-error-indicator-is-constantly-lit)
+  * [Contact Us](https://github.com/ElectronicCats/Cat-Sink/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
